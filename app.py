@@ -1,16 +1,6 @@
 import streamlit as st
 import pandas as pd
-try:
-    import joblib
-except ModuleNotFoundError:
-    import subprocess
-    import sys
-    subprocess.check_call([
-        sys.executable, "-m", "pip", "install", "joblib==1.4.2"
-    ])
-    import joblib
-
-
+import joblib
 
 # Page settings
 st.set_page_config(
