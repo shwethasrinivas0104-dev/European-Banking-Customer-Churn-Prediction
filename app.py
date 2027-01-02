@@ -2,6 +2,7 @@ import streamlit as st
 import pandas as pd
 import joblib
 
+
 # Page settings
 st.set_page_config(
     page_title="European Banking Churn Dashboard",
