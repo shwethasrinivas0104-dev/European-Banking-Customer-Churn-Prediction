@@ -37,7 +37,8 @@ st.write("Machine Learning Dashboard")
 # Load dataset
 @st.cache_data
 def load_data():
-    return pd.read_csv("data/processed/cleaned_banking_data.csv")
+    return pd.read_csv("cleaned_banking_data.csv")
+
 
 # Load trained model
 @st.cache_resource
